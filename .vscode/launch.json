@@ -1,0 +1,111 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "RadixNumerosControl",
+            "request": "launch",
+            "mainClass": "RadixNumerosControl",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "RadixSortDemo",
+            "request": "launch",
+            "mainClass": "RadixSortDemo",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "ShellSortDemo",
+            "request": "launch",
+            "mainClass": "ShellSortDemo",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "OrdenarFechas",
+            "request": "launch",
+            "mainClass": "OrdenarFechas",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "ShellSortAlumnos",
+            "request": "launch",
+            "mainClass": "ShellSortAlumnos",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "main",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "mainn",
+            "request": "launch",
+            "mainClass": "mainn",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "QuickSortExample",
+            "request": "launch",
+            "mainClass": "QuickSortExample",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "ListaDoble",
+            "request": "launch",
+            "mainClass": "ListaDoble",
+            "projectName": "estructura de datos 3er parcial_1a7f5ec9"
+        },
+        {
+            "type": "java",
+            "name": "MetodoDeBurbuja",
+            "request": "launch",
+            "mainClass": "MetodoDeBurbuja",
+            "projectName": "estructura de datos 3er parcial_1a7f5ec9"
+        },
+        {
+            "type": "java",
+            "name": "MetodoDeBurbuja",
+            "request": "launch",
+            "mainClass": "MetodoDeBurbuja",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "ListaSimple",
+            "request": "launch",
+            "mainClass": "ListaSimple",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "ListaDoble",
+            "request": "launch",
+            "mainClass": "ListaDoble",
+            "projectName": "estructura de datos 3er parcial_a03fd68b"
+        },
+        {
+            "type": "java",
+            "name": "ListaSimple",
+            "request": "launch",
+            "mainClass": "ListaSimple",
+            "projectName": "estructura de datos 3er parcial_1a7f5ec9"
+        },
+        {
+            "type": "jdk",
+            "request": "launch",
+            "name": "Launch Java App"
+        }
+    ]
+}
